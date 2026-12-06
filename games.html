@@ -13,19 +13,7 @@
 
 <body>
 
-<header class="site-header">
-    <nav class="container">
-        <ul>
-            <li><a class="brand" href="index.html">David Zevin</a></li>
-        </ul>
-        <ul class="nav-links">
-            <li><a aria-current="page" href="games.html">Games</a></li>
-            <li><a href="projects.html">Other Projects</a></li>
-            <li><a href="blog.html">Blog Posts</a></li>
-            <li><a href="about.html">About Me</a></li>
-        </ul>
-    </nav>
-</header>
+<div id="header"></div>
 
 <main class="container page-main">
 
@@ -41,42 +29,44 @@
 
         <div class="grid">
 
-            <article class="project-card">
-                <!-- TODO: change all the projects everywhere to use this header and upload images for them -->
+            <a href="games/acts.html" class="project-card">
                 <div class="project-art" data-project="ACTS">
                     <img alt="ACTS thumbnail">
                 </div>
+
                 <div class="card-content">
                     <p class="eyebrow">PROJECT 01</p>
                     <h3>ACTS</h3>
                     <p>A semi-stealth, single-player FPS focused on clearing levels, with a speedrun-style timer.</p>
-                    <a href="games/acts.html">Project details →</a>
+                    <span class="card-link">Project details →</span>
                 </div>
-            </article>
+            </a>
 
-            <article class="project-card">
-                <div class="project-art art-two">
-                    <span>GAME DEVELOPMENT</span>
+            <a href="games/cpsc.html" class="project-card" data-featured="true">
+                <div class="project-art" data-project="CPSC">
+                    <img alt="CPSC thumbnail">
                 </div>
+
                 <div class="card-content">
                     <p class="eyebrow">PROJECT 02</p>
                     <h3>CPSC</h3>
                     <p>Add a short description of this project and the course or context it was developed for.</p>
-                    <a href="games/cpsc.html">Project details →</a>
+                    <span class="card-link">Project details →</span>
                 </div>
-            </article>
+            </a>
 
-            <article class="project-card">
-                <div class="project-art art-three">
-                    <span>GAME PROJECT</span>
+            <a href="games/final-outpost.html" class="project-card" data-featured="true">
+                <div class="project-art" data-project="Final Outpost">
+                    <img alt="Final Outpost thumbnail">
                 </div>
+
                 <div class="card-content">
                     <p class="eyebrow">PROJECT 03</p>
                     <h3>Final Outpost</h3>
                     <p>Add a short description of Final Outpost, your role, and the main gameplay systems you worked on.</p>
-                    <a href="games/final-outpost.html">Project details →</a>
+                    <span class="card-link">Project details →</span>
                 </div>
-            </article>
+            </a>
 
         </div>
     </section>
@@ -91,41 +81,42 @@
 
         <div class="grid">
 
-            <article class="project-card">
-                <div class="project-art art-four">
-                    <span>OLDER PROJECT</span>
+            <a href="games/nearly-impossible-game.html" class="project-card">
+                <div class="project-art" data-project="Nearly Impossible Game">
+                    <img alt="Nearly Impossible Game thumbnail">
                 </div>
+
                 <div class="card-content">
                     <p class="eyebrow">PROJECT 04</p>
                     <h3>Nearly Impossible Game</h3>
                     <p>Add a short description of the game, its core challenge, and your contributions.</p>
-                    <a href="games/nearly-impossible-game.html">Project details →</a>
+                    <span class="card-link">Project details →</span>
                 </div>
-            </article>
+            </a>
 
-            <article class="project-card">
-                <div class="project-art art-two">
-                    <span>OLDER PROJECT</span>
+            <a href="games/lazy-writing.html" class="project-card">
+                <div class="project-art" data-project="Lazy Writing">
+                    <img alt="Lazy Writing thumbnail">
                 </div>
+
                 <div class="card-content">
                     <p class="eyebrow">PROJECT 05</p>
                     <h3>Lazy Writing</h3>
                     <p>Add a short description of Lazy Writing and the problem or experience it explores.</p>
-                    <a href="games/lazy-writing.html">Project details →</a>
+                    <span class="card-link">Project details →</span>
                 </div>
-            </article>
-
+            </a>
+            
         </div>
     </section>
 
 </main>
 
-<footer class="container site-footer">
-    <span>© 2026 David Zevin</span>
-    <a href="mailto:your.email@example.com">Get in touch ↗</a>
-</footer>
+<div id="footer"></div>
 
 <script src="js/thumbnails.js"></script>
+<script src="js/header.js"></script>
+<script src="js/footer.js"></script>
 
 </body>
 </html>
