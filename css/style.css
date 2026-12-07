@@ -40,8 +40,8 @@ a:hover { text-decoration: none; }
 .section-heading h2 { margin-bottom: 0; }
 .section-heading > a { color: var(--pico-primary); font-size: .9rem; }
 .grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.2rem; }
-.project-card { padding: 0; overflow: hidden; border: 1px solid var(--pico-card-border-color); background: var(--pico-card-background-color); border-radius: 14px; box-shadow: none; }
-.project-art { min-height: 185px; display: flex; align-items: end; padding: 1.1rem; background: linear-gradient(135deg, #352a4b, #191622 75%); }
+.project-card { display: block; color: inherit; text-decoration: none; cursor: pointer; padding: 0; overflow: hidden; border: 1px solid var(--pico-card-border-color); background: var(--pico-card-background-color); border-radius: 14px; box-shadow: none; }
+.project-art { min-height: 185px; display: flex; position: relative; overflow: hidden; padding: 0; align-items: end; padding: 1.1rem; background: linear-gradient(135deg, #352a4b, #191622 75%); }
 .project-art span { font-size: .7rem; font-weight: 750; letter-spacing: .15em; color: #e6dcff; }
 .art-two { background: radial-gradient(circle at 70% 25%, #7660a5, transparent 35%), linear-gradient(135deg, #29233b, #15131d); }
 .art-three { background: radial-gradient(circle at 30% 35%, #68528d, transparent 32%), linear-gradient(135deg, #252033, #17151f); }
@@ -64,7 +64,7 @@ a:hover { text-decoration: none; }
 .post-preview > div > a { color: var(--pico-primary); font-size: .9rem; }
 .post-number { color: #655b77; font-size: 2rem; font-weight: 700; }
 .about-layout { display: grid; grid-template-columns: minmax(220px, .75fr) 1.5fr; gap: 3rem; margin-top: 3rem; align-items: start; }
-.about-photo { aspect-ratio: 4 / 5; border-radius: 14px; background: linear-gradient(145deg, #44365f, #1b1727 70%); display: grid; place-items: center; color: #c9b9ed; letter-spacing: .15em; font-size: .75rem; }
+.about-photo { aspect-ratio: 4 / 5; border-radius: 14px; overflow: hidden; background: linear-gradient(145deg, #44365f, #1b1727 70%); display: grid; place-items: center; color: #c9b9ed; letter-spacing: .15em; font-size: .75rem; }
 .about-layout h2 { font-size: 1.7rem; }
 .about-layout p { color: var(--pico-muted-color); line-height: 1.8; }
 .about-layout h3 { font-size: 1rem; margin-top: 2rem; }
@@ -104,13 +104,6 @@ a:hover { text-decoration: none; }
     padding: 1rem;
 }
 
-.project-card {
-    display: block;
-    color: inherit;
-    text-decoration: none;
-    cursor: pointer;
-}
-
 .project-card:hover {
     text-decoration: none;
     color: inherit;
@@ -122,12 +115,6 @@ a:hover { text-decoration: none; }
 
 .project-card:hover .card-link {
     text-decoration: underline;
-}
-
-.project-art {
-    position: relative;
-    overflow: hidden;
-    padding: 0;
 }
 
 .project-art img {
