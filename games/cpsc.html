@@ -17,7 +17,11 @@
   <p class="eyebrow">GAME DEVELOPMENT PROJECT</p>
   <h1>CPSC</h1>
   <p class="article-lede">Add a short description of this project and the course or context it was developed for.</p>
-  <div class="project-detail-hero"><span>ADD PROJECT SCREENSHOTS / VIDEO HERE</span></div>
+
+  <div id="media-gallery-placeholder"></div>
+  
+  </div>
+
   <hr>
   <article class="article-body">
     <h2>Overview</h2>
@@ -27,14 +31,33 @@
     <h2>Technical details</h2>
     <p>List the technologies, tools, and technical challenges involved.</p>
     <p class="tag-list"><span>Add technology</span><span>Add skill</span><span>Add tool</span></p>
-    <h2>Media</h2>
-    <p>Add screenshots, gameplay footage, diagrams, or links to a repository or playable build.</p>
   </article>
 </main>
 
 <div id="footer"></div>
 
+<script>
+    window.projectMedia = [
+        {
+            type: "image",
+            src: "../images/CPSC/1.jpg",
+            alt: "Controls Screen"
+        },
+        {
+            type: "image",
+            src: "../images/CPSC/2.jpg",
+            alt: "End Screen"
+        },
+        {
+            type: "video",
+            id: "xgc9sTJ3c-o",
+            title: "ACTS gameplay trailer"
+        }
+    ];
+</script>
+
 <script src="/js/header.js"></script>
+<script src="../js/media-gallery.js"></script>
 <script src="/js/footer.js"></script>
 
 </body>
